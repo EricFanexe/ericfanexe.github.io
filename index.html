@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="Zehao Fan is a Ph.D. student at Rensselaer Polytechnic Institute working on memory-centric LLM inference, KV-cache management, Mixture-of-Experts, and hardware–software co-design." name="description"/>
+<meta content="Zehao Fan is a Ph.D. student at RPI building low-latency LLM inference systems. His work spans mixed-precision MoE serving, sparse attention, and KV cache management." name="description"/>
 <meta content="Zehao Fan" name="author"/>
 <meta content="#f8f9f6" name="theme-color"/>
 <meta content="website" property="og:type"/>
 <meta content="Zehao Fan | LLM Systems &amp; Computer Architecture" property="og:title"/>
-<meta content="Memory-centric LLM inference, KV-cache management, Mixture-of-Experts, and hardware–software co-design. Ph.D. student at RPI." property="og:description"/>
+<meta content="Ph.D. student at RPI working on low-latency LLM inference, mixed-precision MoE serving, sparse attention, and KV cache management." property="og:description"/>
 <title>Zehao Fan | LLM Systems &amp; Computer Architecture</title>
 <link href="assets/favicon.svg" rel="icon" type="image/svg+xml"/>
-<link href="assets/style.css" rel="stylesheet"/>
+<link href="assets/style.css?v=20261214" rel="stylesheet"/>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,7 +22,7 @@
         <a href="#about">About</a>
         <a href="#publications">Publications</a>
         <a href="#background">Background</a>
-        <a class="nav-cv cv-link" href="assets/Zehao_Fan_CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span>CV</span><span class="sr-only"> (PDF)</span></a>
+        <a class="nav-cv cv-link" href="assets/Zehao_Fan_CV.pdf?v=dc7b6833" target="_blank" rel="noopener noreferrer"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span>CV</span><span class="sr-only"> (PDF)</span></a>
       </nav>
     </div>
   </header>
@@ -37,13 +37,13 @@
       <div class="hero-body">
         <div class="intro">
           <p>I am a Ph.D. student in Electrical, Computer, and Systems Engineering at <strong>Rensselaer Polytechnic Institute</strong>, advised by <a href="https://liuliu-cs.github.io/" target="_blank" rel="noopener noreferrer">Prof. Liu Liu</a>.</p>
-          <p>My research focuses on <strong>making large language model inference more efficient</strong> by rethinking how models use memory and move data. I work across computer architecture and AI systems, with an emphasis on KV-cache management, Mixture-of-Experts, and hardware–software co-design. I am also interested in extending these ideas to long-context and agentic LLM workloads.</p>
+          <p>I build <strong>low-latency inference systems for large language models</strong>. For mixture-of-experts (MoE) models, I developed a runtime that adapts expert precision to each request and schedules when to load and run each expert. In benchmarks across four MoE models, it achieved a <strong>1.54× end-to-end speedup</strong> (geometric mean) over SMoE at comparable average accuracy.</p>
+          <p>I also design KV cache layouts that reduce memory traffic during sparse attention. I’m interested in extending this work to long-context and agentic workloads.</p>
         </div>
-        <!-- No internship year, start date, location, or work authorization is assumed. -->
-        <p class="availability"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a21 21 0 0 0 18 0M10 13h4"/></svg><span>I am looking for <strong>summer internship opportunities</strong>.</span></p>
+        <p class="availability"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12a21 21 0 0 0 18 0M10 13h4"/></svg><span>I’m seeking a <strong>summer internship</strong> in ML systems or computer architecture.</span></p>
         <div class="hero-links" aria-label="Contact and academic profiles">
           <div class="contact-links">
-            <a class="cv-button cv-link" href="assets/Zehao_Fan_CV.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span>CV</span><span class="sr-only"> (PDF)</span></a>
+            <a class="cv-button cv-link" href="assets/Zehao_Fan_CV.pdf?v=dc7b6833" target="_blank" rel="noopener noreferrer"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg><span>CV</span><span class="sr-only"> (PDF)</span></a>
             <a href="mailto:fanz2@rpi.edu"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></svg><span>fanz2@rpi.edu</span></a>
           </div>
           <div class="profile-links">
@@ -55,7 +55,7 @@
       </div>
     </section>
 
-    <!-- PUBLICATIONS: Bibliographic entries only. No abstracts, project summaries, or performance claims. -->
+    <!-- Manuscripts use the titles and author order from the public CV. -->
     <section id="publications" class="section" aria-labelledby="publications-title">
       <div class="section-heading">
         <h2 id="publications-title"><svg class="icon " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 5c-3-2-7-2-10-1v15c3-1 7-1 10 1 3-2 7-2 10-1V4c-3-1-7-1-10 1Z"/><path d="M12 5v15"/></svg><span>Publications &amp; manuscripts</span></h2>
@@ -69,24 +69,29 @@
 <div class="publication-links"><a href="https://doi.org/10.1145/3779212.3790226" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="icon" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="20"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg><span>Paper</span></a><a href="https://github.com/EPIC-RPI/STARC" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="icon" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="20"><path d="m8 6-6 6 6 6m8-12 6 6-6 6M14 4l-4 16"></path></svg><span>Code</span></a></div>
 </div>
 </article>
-<article aria-labelledby="pub-arxiv-2512-04476-title" class="publication" id="pub-arxiv-2512-04476">
-<div class="publication-venue"><span class="venue venue-review">Preprint</span></div>
-<div class="publication-content">
-<h3 id="pub-arxiv-2512-04476-title"><a href="https://arxiv.org/abs/2512.04476" rel="noopener noreferrer" target="_blank">Context-Aware Mixture-of-Experts Inference on CXL-Enabled GPU-NDP Systems</a></h3>
-<p class="authors"><strong>Zehao Fan</strong>, Zhenyu Liu, Yunzhen Liu, Yayue Hou, Hadjer Benmeziane, Kaoutar El Maghraoui, Liu Liu.</p>
-<div class="publication-links"><a href="https://arxiv.org/abs/2512.04476" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="icon" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="20"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg><span>arXiv</span></a></div>
-</div>
-</article>
-<article aria-labelledby="pub-arxiv-2512-17073-title" class="publication" id="pub-arxiv-2512-17073">
-<div class="publication-venue"><span class="venue venue-review">Preprint</span></div>
-<div class="publication-content">
-<h3 id="pub-arxiv-2512-17073-title"><a href="https://arxiv.org/abs/2512.17073" rel="noopener noreferrer" target="_blank">Bandwidth-Efficient Adaptive Mixture-of-Experts via Low-Rank Compensation</a></h3>
-<p class="authors">Zhenyu Liu, Yunzhen Liu, <strong>Zehao Fan</strong>, Garrett Gagnon, Yayue Hou, Nan Wu, Yangwook Kang, Liu Liu.</p>
-<div class="publication-links"><a href="https://arxiv.org/abs/2512.17073" rel="noopener noreferrer" target="_blank"><svg aria-hidden="true" class="icon" fill="none" focusable="false" height="20" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewbox="0 0 24 24" width="20"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg><span>arXiv</span></a></div>
-</div>
-</article>
+        <article aria-labelledby="pub-orchestration-title" class="publication" id="pub-orchestration">
+          <div class="publication-venue"><span class="venue venue-review">Under Review</span></div>
+          <div class="publication-content">
+            <h3 id="pub-orchestration-title">Context-Aware Mixture-of-Experts Orchestration</h3>
+            <p class="authors"><strong>Zehao Fan</strong>, Zhenyu Liu, Yayue Hou, Yunzhen Liu, Nan Wu, Hadjer Benmeziane, Kaoutar El Maghraoui, Yinan Wang, Liu Liu.</p>
+            <p class="poster-award">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="8.5" r="6.5"/>
+                <path d="m8 14-2 8 6-3 6 3-2-8"/>
+              </svg>
+              <span><strong>Best Student Poster Award</strong> (Track 2: AI Algorithms) <span class="award-event">9th IBM IEEE CAS and EDS AI Compute Symposium 2026</span></span>
+            </p>
+          </div>
+        </article>
+        <article aria-labelledby="pub-adaptive-recovery-title" class="publication" id="pub-adaptive-recovery">
+          <div class="publication-venue"><span class="venue venue-review">Under Review</span></div>
+          <div class="publication-content">
+            <h3 id="pub-adaptive-recovery-title">Bandwidth-Efficient Adaptive Recovery for Quantized Mixture-of-Experts Serving Systems</h3>
+            <p class="authors">Zhenyu Liu, <strong>Zehao Fan</strong>, Yunzhen Liu, Yayue Hou, Garrett Gagnon, Nan Wu, Yangwook Kang, Liu Liu.</p>
+          </div>
+        </article>
 <article aria-labelledby="pub-maskcoft-title" class="publication" id="pub-maskcoft">
-<div class="publication-venue"><span class="venue venue-review">Preprint</span></div>
+<div class="publication-venue"><span class="venue venue-review">Under Review</span></div>
 <div class="publication-content">
 <h3 id="pub-maskcoft-title"><a href="https://arxiv.org/abs/2609.34077" rel="noopener noreferrer" target="_blank">MaskCoFT: Masked Co-Adaptive Fine-Tuning for Memory-Efficient MoE Inference</a></h3>
 <p class="authors">Junfeng Wu, <strong>Zehao Fan</strong>, Hadjer Benmeziane, Kaoutar El Maghraoui, Liu Liu, Yinan Wang.</p>
@@ -105,7 +110,7 @@
             <article class="education-item">
               <h3>Rensselaer Polytechnic Institute</h3>
               <p>Ph.D. student in Electrical, Computer,<br class="desktop-break"> and Systems Engineering</p>
-              <p class="education-date">Aug. 2024 – Present</p>
+              <p class="education-date">Aug. 2024 – May 2029 (expected)</p>
             </article>
             <article class="education-item">
               <h3>University of Science and Technology of China</h3>

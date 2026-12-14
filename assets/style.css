@@ -76,6 +76,10 @@ h2 .icon { width: 23px; height: 23px; color: var(--accent); stroke-width: 1.65; 
 .publication-links { display: flex; align-items: center; flex-wrap: wrap; gap: 23px; margin-top: 8px; font-size: 12.5px; font-weight: 550; }
 .publication-links a { display: inline-flex; align-items: center; gap: 6px; padding-block: 3px; }
 .publication-links .icon { width: 15px; height: 15px; }
+.poster-award { display: flex; align-items: flex-start; gap: 7px; margin-top: 11px; color: var(--accent); font-size: 13px; line-height: 1.65; }
+.poster-award .icon { width: 17px; height: 17px; margin-top: 2px; }
+.poster-award strong { font-weight: 650; }
+.award-event { display: block; color: var(--muted); font-size: 12.5px; }
 .background-section { padding-bottom: 47px; }
 .background-grid { display: grid; grid-template-columns: minmax(0,1.28fr) minmax(0,1fr); gap: 72px; }
 .education-list, .service-list { margin-top: 27px; }
